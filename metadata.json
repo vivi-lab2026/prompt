@@ -1,0 +1,7 @@
+{
+  "name": "GAS PROMPT BUILDER AI",
+  "description": "Aplikasi profesional pembuat prompt terstruktur dan generator Google Spreadsheet otomatis untuk membangun aplikasi Google Apps Script (GAS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
